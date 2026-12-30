@@ -131,7 +131,7 @@ with tab4:
 - Covers inpatient at public hospitals for all listed dependants
 
 **Medical emergencies:**
-- Kenya National Ambulance: **0800 723 253** (free)
+- Ambulance in Kenya: **999** or **112**, or Kenya Red Cross **1199** (free, dialled from within Kenya)
 - Kenyatta National Hospital: **020 272 6300**
 - Aga Khan Hospital Nairobi: **020 366 2000** (private, accepts foreign insurance)
 
